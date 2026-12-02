@@ -2,8 +2,8 @@
   "shift_num": 2,
   "shift_label_ru": "Смена 2 (01.12 18:00 - 06:00)",
   "shift_label_he": "משמרת 2 (01.12 18:00 - 06:00)",
-  "total_sets": 2,
-  "total_parts": 6,
+  "total_sets": 101,
+  "total_parts": 305,
   "labels": [
     "18:00",
     "19:00",
@@ -20,18 +20,18 @@
     "06:00"
   ],
   "values": [
-    6,
+    33,
+    53,
+    20,
     0,
+    28,
+    42,
+    22,
+    25,
+    33,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    30,
+    19,
     0
   ],
   "summary": {
@@ -40,12 +40,12 @@
       "sets": 0
     },
     "mashkof_masgirut": {
-      "parts": 0,
-      "sets": 0
+      "parts": 205,
+      "sets": 68
     },
     "mashkof_mamad": {
-      "parts": 6,
-      "sets": 2
+      "parts": 100,
+      "sets": 33
     },
     "doors_mamad": {
       "parts": 0,
